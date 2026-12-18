@@ -170,7 +170,9 @@ SAE-1.02-Grundy/
 |   └── SimpleInput.class
 │
 └── documents/
-    └── Rapport.pdf
+    ├── Planning.pdf
+    └── SujetSAE1.02GrundyFibal.pdf
+
 ```
 
 *Cette arborescence représente l'organisation prévue du dépôt.*
@@ -215,8 +217,8 @@ Les commandes exactes d'exécution dépendent du point d'entrée défini dans ch
 Projet réalisé dans le cadre de la SAÉ S1.02 – Comparaison d'approches algorithmiques.
 
 **Membres du projet :**
-- Nom Prénom
-- Nom Prénom
+- Riallin Gweltaz
+- Pinsec Antoine
 
 **Formation :** BUT Informatique  
 **Établissement :** IUT de Vannes – Université Bretagne Sud  
