@@ -1,9 +1,6 @@
 // compilation : javac -d ../class ../src/GrundyRecBasicEff.java
 // execution : java Start GrundyRecBasicEff
 
-// compilation : javac -d ../class ../src/GrundyRecBasic.java
-// execution : java Start GrundyRecBasic
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
