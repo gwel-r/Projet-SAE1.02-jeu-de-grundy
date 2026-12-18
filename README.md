@@ -164,6 +164,10 @@ SAE-1.02-Grundy/
 │   ├── GrundyRecLosingAndWinning.java
 │   ├── GrundyRecNeutralLoser.java
 │   └── GrundyRecWplusWequalsL.java
+|
+├── class/
+│   ├── Strart.class
+|   └── SimpleInput.class
 │
 └── documents/
     └── Rapport.pdf
